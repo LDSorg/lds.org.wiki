@@ -16,6 +16,7 @@ lds.org/maps
 * clusters: <http://www.lds.org/maps/services/layers/clusters?lang=eng&ids=meetinghouse&north=40.34778698010012&south=40.30689082506321&east=-111.66744248138428&west=-111.69327751861573&zoom=14&scale=false>
 * meetinghouse details: <http://www.lds.org/maps/services/layers/details?id=5185939-01-01&layer=meetinghouse&lang=eng>
 
+* [other](lds-maps-api-other)
 
 search
 ---
