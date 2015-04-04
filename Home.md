@@ -3,16 +3,15 @@ Welcome to the lds.org wiki!
 API for 3rd Party Apps and Services
 =======
 
-See [LDS I/O](https://lds.io)
+### See [LDS I/O](https://lds.io)
 
 LDS.org API Documentation
-=========================
+-------------------------
 
 This material is just for reference and debugging. Use <https://lds.io> if you're looking to build web / mobile / or desktop apps.
 
 
-(Do not use) LDS.org Raw API
-=======
+### (Do not use) LDS.org Raw API
 
 **Don't use the LDS.org API** directly.
 
