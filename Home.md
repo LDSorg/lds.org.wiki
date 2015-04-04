@@ -21,6 +21,7 @@ If the API you need isn't available at https://lds.io, make an issue or send a p
   * <http://tech.lds.org/wiki/LDS_Tools_Web_Services>
   * <https://tech.lds.org/mobile/ldstools/config.json>
 * [lds maps api](lds-maps-api)
+* [lds scripture annotation api](lds-scripture-annotation-api)
 * [lds desktop browser api](desktop-browser-api) (very inconsistent and kludgy)
   * Calendar - [lds.org/church-calendar/services/lucrs/](https://www.lds.org/church-calendar/services/lucrs/)
     * [/mem/hasViewedDirectoryWelcomeMsg/](https://www.lds.org/church-calendar/services/lucrs/mem/hasViewedDirectoryWelcomeMsg/)
