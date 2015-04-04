@@ -1,9 +1,9 @@
 Welcome to the lds.org wiki!
 
-LDS I/O - API for 3rd Party Apps and Services
+API for 3rd Party Apps and Services
 =======
 
-See <https://lds.io>
+See [LDS I/O](https://lds.io)
 
 LDS.org API Documentation
 =========================
