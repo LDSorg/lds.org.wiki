@@ -1,7 +1,9 @@
 READ THIS FIRST
 =====
 
-See <https://lds.io> for accessing API data and developing browser, mobile, and desktop apps.
+### <https://lds.io>
+
+LDS I/O provides security features and APIs appropriate for accessing data and developing browser, mobile, and desktop apps.
 
 (DEPRECATED) Desktop Browser API
 ===
