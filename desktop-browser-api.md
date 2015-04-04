@@ -1,4 +1,9 @@
-Desktop Browser API
+READ THIS FIRST
+=====
+
+See <https://lds.io> for accessing API data and developing browser, mobile, and desktop apps.
+
+(DEPRECATED) Desktop Browser API
 ===
 
 **This API is old and kludgy. See https://lds.io instead.**
